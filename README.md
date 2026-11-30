@@ -30,20 +30,21 @@ Browse by category folder above.
 
 ### 🏠 Start Here: Smart Home Fundamentals
 
-[**Smart Home Fundamentals**](https://pipbuilds.com/guides/smart-home-fundamentals/) is a beginner series from Purpose in Practice. The first two lessons are available now.
+[**Smart Home Fundamentals**](https://pipbuilds.com/guides/smart-home-fundamentals/) is a beginner series from Purpose in Practice. Lessons 1, 2, and 4 are available now.
 
-1. **What Is Home Assistant?** [Read the GitHub guide](what-is-home-assistant/README.md) or [watch the Short](https://www.youtube.com/shorts/QlvRhYp9MJQ).
-2. **What Is Smart Home Automation?** [Read Lesson 2](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-2) or [watch Beyond the Push of a Button](https://youtu.be/qEJweT6_yKc). Learn how triggers, conditions and actions work together.
+- Lesson 1 — **What Is Home Assistant?** [Read the GitHub guide](what-is-home-assistant/README.md) or [watch the Short](https://www.youtube.com/shorts/QlvRhYp9MJQ).
+- Lesson 2 — **What Is Smart Home Automation?** [Read Lesson 2](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-2) or [watch Beyond the Push of a Button](https://youtu.be/qEJweT6_yKc). Learn how triggers, conditions and actions work together.
+
+- Lesson 4 — **What Is a Smart Home Hub, and Do You Need One?** [Read Lesson 4](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-4) or [watch on YouTube](https://youtu.be/6wzv85HPki0). Then compare options in the [Home Assistant Hardware guide](home-assistant-hardware/README.MD).
 
 #### Planned lessons
 
-3. What Are Smart Home Sensors?
-4. What Is a Smart Home Hub, and Do You Need One? This lesson leads into the [Home Assistant Hardware guide](home-assistant-hardware/README.MD).
-5. Understanding Zigbee, Wi-Fi, Thread and Matter
-6. Local vs. Cloud Smart Homes
-7. How to Build Your First Automation
-8. How Much Does a Smart Home Cost?
-9. Common Smart Home Mistakes
+- Lesson 3 — What Are Smart Home Sensors?
+- Lesson 5 — Understanding Zigbee, Wi-Fi, Thread and Matter
+- Lesson 6 — Local vs. Cloud Smart Homes
+- Lesson 7 — How to Build Your First Automation
+- Lesson 8 — How Much Does a Smart Home Cost?
+- Lesson 9 — Common Smart Home Mistakes
 
 ### 🔧 ESPHome Beginner Tutorials
 
