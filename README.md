@@ -28,10 +28,22 @@ The goal isn't to recommend the most expensive solution.
 
 Browse by category folder above.
 
-### 🏠 Start Here: What Is Home Assistant?
+### 🏠 Start Here: Smart Home Fundamentals
 
-[**What Is Home Assistant? — The Universal Remote for Your Smart Home**](what-is-home-assistant/README.md)  
-A plain-English introduction to smart-home ecosystems, integrations, automations and local control. Educational, beginner-friendly, and no affiliate links.
+[**Smart Home Fundamentals**](https://pipbuilds.com/guides/smart-home-fundamentals/) is a beginner series from Purpose in Practice. The first two lessons are available now.
+
+1. **What Is Home Assistant?** [Read the GitHub guide](what-is-home-assistant/README.md) or [watch the Short](https://www.youtube.com/shorts/QlvRhYp9MJQ).
+2. **What Is Smart Home Automation?** [Read Lesson 2](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-2) or [watch Beyond the Push of a Button](https://youtu.be/qEJweT6_yKc). Learn how triggers, conditions and actions work together.
+
+#### Planned lessons
+
+3. What Are Smart Home Sensors?
+4. What Is a Smart Home Hub, and Do You Need One? This lesson leads into the [Home Assistant Hardware guide](home-assistant-hardware/README.MD).
+5. Understanding Zigbee, Wi-Fi, Thread and Matter
+6. Local vs. Cloud Smart Homes
+7. How to Build Your First Automation
+8. How Much Does a Smart Home Cost?
+9. Common Smart Home Mistakes
 
 ### 🔧 ESPHome Beginner Tutorials
 
