@@ -269,7 +269,7 @@ That's one reason I've also experimented with smart vent controls and room-level
 ### Related DIY Projects
 
 - [ESPHome MultiSensor](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum)
-- [ESPHome MultiSensor Decora](https://github.com/loperkin/ESPHome-MultiSensor-Decora)
+- [ESPHome MultiSensor Decora · builds and orders on hold](https://github.com/loperkin/ESPHome-MultiSensor-Decora)
 - [Yet Another Smart Vent — Additions](https://github.com/loperkin/yet-another-smart-vent-additions)
 
 Smart vents also require care: restricting airflow can affect HVAC static pressure and equipment performance. They aren't a substitute for proper system design.
@@ -340,7 +340,7 @@ Real-world feedback helps make these guides more useful.
 ## 🔗 More from Purpose in Practice
 
 - [⚖️ All Tech Guides & Comparisons](../README.md)
-- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.md)
+- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.MD)
 - [🏠 Smart Home Ecosystems](../smart-home-ecosystems/README.md)
 - [🌬️ Yet Another Smart Vent — Additions](https://github.com/loperkin/yet-another-smart-vent-additions)
 - [🏠 ESPHome MultiSensor](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum)
