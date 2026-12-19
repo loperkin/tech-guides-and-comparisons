@@ -15,7 +15,7 @@ This is a beginner-friendly learning path based on the original ESPHome MultiSen
 | 3. Prepare connections | [Soldering ESP32-C3 headers](https://www.youtube.com/watch?v=cIKWinRn8Eo) | Header soldering |
 | 4. Flash ESPHome | [Flash and Program the MultiSensor](https://www.youtube.com/watch?v=m8oFuj_5kZI) | ESPHome programming walkthrough |
 | 5. Put it to work | [Presence-based lighting automation](https://www.youtube.com/watch?v=vPH7IRKjb40) | Using occupancy and light data |
-| 6. Explore the upgrade | [Decora V2 update (26 sec)](https://www.youtube.com/watch?v=O4q-jh0e4ZQ) | Cleaner wall-mounted version |
+| 6. See the design revision | [Decora V2 update (26 sec)](https://www.youtube.com/watch?v=O4q-jh0e4ZQ) | Design reference only. Builds and orders are on hold while temperature accuracy is checked. |
 
 [Watch the complete MultiSensor build](https://www.youtube.com/watch?v=qFK2t_15cas) for the longer project narrative.
 

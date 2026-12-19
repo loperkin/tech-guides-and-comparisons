@@ -26,25 +26,25 @@ The goal isn't to recommend the most expensive solution.
 
 ## 📚 Explore the Guides
 
-Browse by category folder above.
+[Browse all PIP Builds guides](https://pipbuilds.com/guides/) or go straight to [ecosystems](smart-home-ecosystems/README.md), [doorbells](smart-doorbells/README.MD) or [thermostats](smart-thermostats/README.md).
 
 ### 🏠 Start Here: Smart Home Fundamentals
 
-[**Smart Home Fundamentals**](https://pipbuilds.com/guides/smart-home-fundamentals/) is a beginner series from Purpose in Practice. Lessons 1, 2, and 4 are available now.
+All nine [Smart Home Fundamentals lessons](https://pipbuilds.com/guides/smart-home-fundamentals/) are available. If you’re new to Home Assistant, start with Lesson 1. If it’s already running, try the door sensor and lamp project in Lesson 7.
 
-- Lesson 1 — **What Is Home Assistant?** [Read the GitHub guide](what-is-home-assistant/README.md) or [watch the Short](https://www.youtube.com/shorts/QlvRhYp9MJQ).
-- Lesson 2 — **What Is Smart Home Automation?** [Read Lesson 2](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-2) or [watch Beyond the Push of a Button](https://youtu.be/qEJweT6_yKc). Learn how triggers, conditions and actions work together.
+| Lesson | Read on PIP Builds | Video |
+| --- | --- | --- |
+| 1 | [What is Home Assistant?](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-1) | [Watch](https://youtube.com/shorts/QlvRhYp9MJQ) |
+| 2 | [How automation works](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-2) | [Watch](https://youtu.be/qEJweT6_yKc) |
+| 3 | [Four kinds of sensors](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-3) | [Watch](https://www.youtube.com/shorts/X8Eor4hCVKE) |
+| 4 | [Do you need a hub?](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-4) | [Watch](https://youtu.be/6wzv85HPki0) |
+| 5 | [Zigbee, Wi-Fi, Thread and Matter](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-5) | [Watch](https://www.youtube.com/shorts/Uhzzz-5yxXc) |
+| 6 | [What works offline?](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-6) | [Watch](https://www.youtube.com/shorts/cjzlty33p7Q) |
+| 7 | [Build a door sensor and lamp automation](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-7) | [Watch](https://www.youtube.com/shorts/sLLX4S8Jmcw) |
+| 8 | [Plan a smart home budget](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-8) | [Watch](https://www.youtube.com/shorts/fK1t01HjkjE) |
+| 9 | [Avoid ten common mistakes](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-9) | [Watch](https://www.youtube.com/shorts/7Z-aOYqjoSI) |
 
-- Lesson 4 — **What Is a Smart Home Hub, and Do You Need One?** [Read Lesson 4](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-4) or [watch on YouTube](https://youtu.be/6wzv85HPki0). Then compare options in the [Home Assistant Hardware guide](home-assistant-hardware/README.MD).
-
-#### Planned lessons
-
-- Lesson 3 — What Are Smart Home Sensors?
-- Lesson 5 — Understanding Zigbee, Wi-Fi, Thread and Matter
-- Lesson 6 — Local vs. Cloud Smart Homes
-- Lesson 7 — How to Build Your First Automation
-- Lesson 8 — How Much Does a Smart Home Cost?
-- Lesson 9 — Common Smart Home Mistakes
+[Read the GitHub introduction](what-is-home-assistant/README.md) · [Compare Home Assistant hardware](home-assistant-hardware/README.MD) · [Browse the companion buying guides](https://pipbuilds.com/guides/smart-home-fundamentals/#buying-guides)
 
 ### 🔧 ESPHome Beginner Tutorials
 
@@ -162,7 +162,7 @@ My other repositories include:
 | Project | Repository |
 |---|---|
 | 🏠 ESPHome MultiSensor | [Presence, Light, Temperature & Humidity](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum) |
-| 🔌 ESPHome MultiSensor Decora | [Custom PCB & Wall-Mounted Sensor](https://github.com/loperkin/ESPHome-MultiSensor-Decora) |
+| 🔌 ESPHome MultiSensor Decora | [Decora design reference · builds and orders on hold](https://github.com/loperkin/ESPHome-MultiSensor-Decora) |
 | 🔐 ESPHome Alarmo Keypad | [Physical Alarm Keypad](https://github.com/loperkin/another-esphome-alarmo-keypad) |
 | 🌬️ Yet Another Smart Vent — Additions | [Smart HVAC Airflow Control](https://github.com/loperkin/yet-another-smart-vent-additions) |
 | 🖨️ 3D Printing Workshop | [Functional Prints & Equipment](https://github.com/loperkin/3D-Printing-Workshop) |

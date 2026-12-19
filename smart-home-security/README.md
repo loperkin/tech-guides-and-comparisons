@@ -403,7 +403,7 @@ Security technology changes, and real-world experience matters.
 ## 🔗 More from Purpose in Practice
 
 - [⚖️ All Tech Guides & Comparisons](../README.md)
-- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.md)
+- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.MD)
 - [🔐 ESPHome Alarmo Keypad Repository](https://github.com/loperkin/another-esphome-alarmo-keypad)
 - [🎬 Purpose in Practice on YouTube](https://www.youtube.com/@PurposeinPracticeCh)
 - [🏠 Main GitHub Profile](https://github.com/loperkin)
