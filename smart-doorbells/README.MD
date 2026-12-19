@@ -335,7 +335,7 @@ Real-world experience is often more valuable than a marketing specification shee
 ## 🔗 More from Purpose in Practice
 
 - [⚖️ All Tech Guides & Comparisons](../README.md)
-- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.md)
+- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.MD)
 - [🔐 Smart Home Security Comparison](../smart-home-security/README.md)
 - [🏠 ESPHome MultiSensor](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum)
 - [🎬 Purpose in Practice on YouTube](https://www.youtube.com/@PurposeinPracticeCh)
