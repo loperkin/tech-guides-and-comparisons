@@ -97,6 +97,8 @@ There is a learning curve, though. It is more flexible than many single-brand ap
 
 ## 🧭 Where do I go next?
 
+Continue with [Lesson 2, how automation works](https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-2), or [browse the complete course](https://pipbuilds.com/guides/smart-home-fundamentals/).
+
 1. [Compare Home Assistant hardware](../home-assistant-hardware/README.MD) — Green, Raspberry Pi 5, or mini PC.
 2. [Compare smart-home ecosystems](../smart-home-ecosystems/README.md) — Apple Home, Alexa, and Home Assistant.
 3. [Explore whole-house smart lighting](../smart-lighting/README.md).
