@@ -331,7 +331,7 @@ If you're considering Home Assistant, one of the first decisions is choosing the
 
 I've created a separate guide comparing Home Assistant Green, Raspberry Pi 5, and Mini PCs.
 
-**[🏠 Read My Home Assistant Hardware Comparison](../home-assistant-hardware/README.md)**
+**[🏠 Read My Home Assistant Hardware Comparison](../home-assistant-hardware/README.MD)**
 
 ### Home Assistant Hardware Options
 
@@ -383,9 +383,9 @@ Probably.
 ## 🔗 More from Purpose in Practice
 
 - [⚖️ All Tech Guides & Comparisons](../README.md)
-- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.md)
+- [🏠 Home Assistant Hardware Comparison](../home-assistant-hardware/README.MD)
 - [🔐 Smart Home Security Comparison](../smart-home-security/README.md)
-- [🔔 Smart Doorbell Comparison](../smart-doorbells/README.md)
+- [🔔 Smart Doorbell Comparison](../smart-doorbells/README.MD)
 - [🏠 ESPHome MultiSensor](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum)
 - [🎬 Purpose in Practice on YouTube](https://www.youtube.com/@PurposeinPracticeCh)
 - [🏠 Main GitHub Profile](https://github.com/loperkin)
